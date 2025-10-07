@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Practice Tasks</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    img {
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>HIDE AND SHOW</h2>
+  
+  <img id="myImage" src="https://yumove.co.uk/cdn/shop/articles/custom_resized_f30ef82c-c32b-4b5f-aab2-7ae103e9c7cf.jpg?v=1742568467" alt="Example Image">
+  <br>
+  <button id="hideBtn">Hide</button>
+  <button id="showBtn">Show</button>
+
+  <script>
+    $("#hideBtn").click(function() {
+      $("#myImage").hide();
+    });
+    $("#showBtn").click(function() {
+      $("#myImage").show();
+    });
+  </script>
+
+</body>
+</html>

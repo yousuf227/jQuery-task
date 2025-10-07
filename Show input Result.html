@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Practice Tasks</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+<h2>SHOW INPUT VALUE</h2>
+  <br>
+  <input type="text" id="userInput" placeholder="Type something...">
+  <button id="showValueBtn">Show Input</button>
+  <p id="result"></p>
+
+  <script>
+
+    $("#showValueBtn").click(function() {
+      let value = $("#userInput").val();
+      $("#result").text(value);
+    });
+  </script>
+
+</body>
+</html>

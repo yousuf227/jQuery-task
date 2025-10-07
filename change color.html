@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Practice Tasks</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+  <p id="myText">This is a paragraph.</p>
+  <button id="changeColorBtn">Change Color</button>
+  <button id="defaultcolor">Default Color</button>
+  
+  <script>
+    $("#changeColorBtn").click(function() {
+      $("#myText").css("color", "red");
+    });
+    
+    $("#defaultcolor").click(function() {
+      $("#myText").css("color", "black");
+    });
+  </script>
+
+</body>
+</html>
